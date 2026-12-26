@@ -1,0 +1,9 @@
+# Invented example data. Replace every row with your own readings.
+# length_m, time for 10 swings in s (three repeats)
+length_m,t1_s,t2_s,t3_s
+0.400,12.68,12.74,12.66
+0.500,14.21,14.16,14.25
+0.600,15.52,15.60,15.55
+0.700,16.83,16.75,16.79
+0.800,17.92,17.99,17.94
+0.900,19.01,19.08,19.04
