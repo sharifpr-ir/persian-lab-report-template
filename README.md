@@ -20,13 +20,13 @@
 
 ## شروع در Overleaf
 
-۱. همه فایل‌ها را با دکمه Code و سپس Download ZIP بگیرید.
+۱. وارد حساب Overleaf شوید و این پیوند را بزنید. یک نسخه از قالب با کامپایلر درست در حساب شما ساخته می‌شود:
 
-۲. در Overleaf گزینه New Project و سپس Upload Project را بزنید.
+**[باز کردن قالب در Overleaf](https://www.overleaf.com/docs?snip_uri=https://github.com/sharifpr-ir/persian-lab-report-template/archive/refs/heads/main.zip&engine=xelatex&main_document=main.tex&snip_name=persian-lab-report-template)**
 
-۳. در منوی پروژه، Compiler را روی XeLaTeX بگذارید.
+۲. نام درس، گروه و تاریخ را در `settings.tex` عوض کنید.
 
-۴. نام درس، گروه و تاریخ را در `settings.tex` عوض کنید.
+اگر پیوند باز نشد، فایل‌ها را با دکمه Code و سپس Download ZIP بگیرید، در Overleaf گزینه New Project و سپس Upload Project را بزنید و Compiler را روی XeLaTeX بگذارید.
 
 ## حساب کردن عددها
 
@@ -54,5 +54,7 @@ latexmk -xelatex main.tex
 </div>
 
 ## English
+
+**[Open in Overleaf](https://www.overleaf.com/docs?snip_uri=https://github.com/sharifpr-ir/persian-lab-report-template/archive/refs/heads/main.zip&engine=xelatex&main_document=main.tex&snip_name=persian-lab-report-template)**
 
 A Persian (right-to-left) LaTeX template for lab reports in physics and engineering courses. A worked pendulum experiment shows every section: raw data table with uncertainties, a line fit drawn with pgfplots, propagation of uncertainty, and a discussion that sizes each error. The small Python script recomputes the table and the result from the CSV file. The example data are invented. Compile with XeLaTeX. Not an official template of any university. Code: MIT. Vazirmatn font: SIL OFL.
