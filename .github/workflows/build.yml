@@ -1,6 +1,7 @@
 name: Build PDF
 on:
   push:
+    branches: [main]
     paths: ['**.tex', '**.bib', 'fonts/**', '.github/workflows/build.yml']
   workflow_dispatch:
 permissions:
